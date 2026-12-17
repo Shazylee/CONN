@@ -1,0 +1,6 @@
+{
+  "name": "CertiQNN",
+  "description": "Certifying quantized neural network compiler generating static-arena C99 edge code and machine-checkable Lean 4 safety and numerical error certificates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

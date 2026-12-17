@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">CertiQNN</string>
+    <string name="nav_compile">Compile</string>
+    <string name="nav_memory">Memory</string>
+    <string name="nav_error">Error</string>
+    <string name="nav_artifacts">Code &amp; Gap</string>
+    <string name="hero_banner_desc">Quantized neural network compiler blueprint schematic</string>
+    <string name="status_certified">CERTIFICATE VERIFIED</string>
+    <string name="status_rejected">CERTIFICATE REJECTED</string>
+    <string name="copy_success">Copied to clipboard</string>
+    <string name="share_code">Share</string>
+    <string name="copy_code">Copy</string>
+</resources>
